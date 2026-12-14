@@ -1,0 +1,1174 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#f5f9fc;
+    color:#1f2937;
+    line-height:1.7;
+}
+
+/* ==========================
+   NAVIGATION
+========================== */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:white;
+    box-shadow:0 2px 15px rgba(0,0,0,.08);
+}
+
+.navbar{
+    max-width:1400px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:1rem 2rem;
+}
+
+.logo{
+    font-size:1.4rem;
+    font-weight:800;
+    color:#0f766e;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:2rem;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#334155;
+    font-weight:600;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#0ea5e9;
+}
+
+.menu-btn{
+    display:none;
+    border:none;
+    background:none;
+    font-size:1.6rem;
+    cursor:pointer;
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero{
+    min-height:85vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    background:
+    linear-gradient(
+        rgba(14,165,233,.9),
+        rgba(15,118,110,.9)
+    );
+
+    color:white;
+    padding:4rem 2rem;
+}
+
+.hero-content{
+    max-width:900px;
+}
+
+.hero h1{
+    font-size:4rem;
+    font-weight:900;
+    margin-bottom:1rem;
+}
+
+.hero p{
+    font-size:1.3rem;
+    margin-bottom:2rem;
+}
+
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    gap:1rem;
+    flex-wrap:wrap;
+}
+
+.btn-primary,
+.btn-secondary{
+    padding:14px 30px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:700;
+    transition:.3s;
+}
+
+.btn-primary{
+    background:white;
+    color:#0f766e;
+}
+
+.btn-secondary{
+    border:2px solid white;
+    color:white;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover{
+    transform:translateY(-3px);
+}
+
+/* ==========================
+   STATS
+========================== */
+
+.stats-section{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:1.5rem;
+
+    max-width:1300px;
+    margin:auto;
+    margin-top:-60px;
+    padding:2rem;
+}
+
+.stat-card{
+    background:white;
+    padding:2rem;
+    text-align:center;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.stat-card h2{
+    color:#0ea5e9;
+    font-size:2rem;
+}
+
+/* ==========================
+   GENERAL SECTIONS
+========================== */
+
+.section{
+    padding:6rem 2rem;
+}
+
+.alt-section{
+    background:#eef7fb;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:3rem;
+    font-size:2.5rem;
+    color:#0f172a;
+}
+
+/* ==========================
+   CARD GRIDS
+========================== */
+
+.card-grid{
+    max-width:1300px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:2rem;
+}
+
+.info-card{
+    background:white;
+    padding:2rem;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.info-card:hover{
+    transform:translateY(-8px);
+}
+
+.info-card h3{
+    color:#0ea5e9;
+    margin-bottom:1rem;
+}
+
+/* ==========================
+   DECISION TOOL
+========================== */
+
+.decision-box{
+    max-width:800px;
+    margin:auto;
+    text-align:center;
+    background:white;
+    padding:3rem;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.decision-buttons{
+    margin-top:2rem;
+}
+
+.decision-buttons button{
+    padding:14px 25px;
+    margin:.5rem;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:#0ea5e9;
+    color:white;
+    font-weight:700;
+}
+
+#decisionResult{
+    margin-top:2rem;
+    font-size:1.2rem;
+    font-weight:700;
+}
+
+/* ==========================
+   BILLING
+========================== */
+
+.bill-grid{
+    max-width:1200px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:1rem;
+}
+
+.bill-item{
+    background:white;
+    padding:1.5rem;
+    text-align:center;
+    border-radius:15px;
+    font-weight:600;
+}
+
+.tip-box{
+    max-width:900px;
+    margin:3rem auto 0;
+
+    background:#dcfce7;
+    border-left:6px solid #16a34a;
+    padding:1.5rem;
+    border-radius:10px;
+}
+
+/* ==========================
+   COMPARISON
+========================== */
+
+.comparison-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:2rem;
+
+    max-width:1200px;
+    margin:auto;
+}
+
+.comparison-card{
+    background:white;
+    padding:2rem;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.comparison-card h3{
+    margin-bottom:1rem;
+    color:#0ea5e9;
+}
+
+.comparison-card ul{
+    padding-left:1.2rem;
+}
+
+/* ==========================
+   INSURANCE
+========================== */
+
+.insurance-grid{
+    max-width:1300px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:2rem;
+}
+
+.insurance-card{
+    background:white;
+    padding:2rem;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+/* ==========================
+   TIMELINE
+========================== */
+
+.timeline{
+    max-width:900px;
+    margin:auto;
+}
+
+.timeline-item{
+    background:white;
+    padding:1.5rem;
+    margin:1rem 0;
+    border-left:6px solid #0ea5e9;
+    border-radius:10px;
+}
+
+/* ==========================
+   COST TABLE
+========================== */
+
+.cost-table{
+    width:100%;
+    max-width:1000px;
+    margin:auto;
+    border-collapse:collapse;
+    overflow:hidden;
+    background:white;
+    border-radius:20px;
+}
+
+.cost-table th{
+    background:#0ea5e9;
+    color:white;
+}
+
+.cost-table th,
+.cost-table td{
+    padding:1rem;
+    text-align:center;
+    border:1px solid #e5e7eb;
+}
+
+/* ==========================
+   FAQ
+========================== */
+
+.faq-container{
+    max-width:900px;
+    margin:auto;
+}
+
+.faq-item{
+    margin-bottom:1rem;
+}
+
+.faq-question{
+    width:100%;
+    padding:1.2rem;
+    border:none;
+    background:#0ea5e9;
+    color:white;
+    font-weight:700;
+    text-align:left;
+    cursor:pointer;
+    border-radius:10px;
+}
+
+.faq-answer{
+    display:none;
+    background:white;
+    padding:1rem;
+    border-radius:0 0 10px 10px;
+}
+
+/* ==========================
+   GLOSSARY
+========================== */
+
+#glossarySearch{
+    display:block;
+    max-width:700px;
+    width:100%;
+    margin:0 auto 2rem;
+
+    padding:1rem;
+    border-radius:10px;
+    border:2px solid #cbd5e1;
+}
+
+#glossaryContainer{
+    max-width:900px;
+    margin:auto;
+}
+
+.glossary-term{
+    background:white;
+    margin-bottom:1rem;
+    padding:1rem;
+    border-radius:10px;
+}
+
+/* ==========================
+   RESOURCES
+========================== */
+
+.resource-grid{
+    max-width:1200px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:2rem;
+}
+
+.resource-card{
+    background:white;
+    padding:2rem;
+    text-align:center;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+/* ==========================
+   FEEDBACK
+========================== */
+
+.feedback-section{
+    padding:6rem 2rem;
+    text-align:center;
+}
+
+.feedback-section form{
+    max-width:700px;
+    margin:auto;
+}
+
+.feedback-section input,
+.feedback-section textarea{
+    width:100%;
+    margin:1rem 0;
+    padding:1rem;
+    border:1px solid #cbd5e1;
+    border-radius:10px;
+}
+
+.feedback-section button{
+    padding:14px 30px;
+    border:none;
+    border-radius:10px;
+    background:#0ea5e9;
+    color:white;
+    cursor:pointer;
+    font-weight:700;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:2rem;
+}
+
+/* ==========================
+   SCROLL ANIMATION
+========================== */
+
+.hidden{
+    opacity:0;
+    transform:translateY(50px);
+    transition:all .8s ease;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media(max-width:900px){
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    .nav-links{
+        display:none;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+
+    .section-title{
+        font-size:2rem;
+    }
+}
+.clickable-card{
+    cursor:pointer;
+}
+
+.clickable-card:hover{
+    transform:translateY(-10px);
+}
+
+.modal{
+    display:none;
+
+    position:fixed;
+    z-index:9999;
+
+    left:0;
+    top:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,.6);
+}
+
+.modal-content{
+
+    background:white;
+
+    width:90%;
+    max-width:700px;
+
+    margin:5% auto;
+
+    padding:2rem;
+
+    border-radius:20px;
+
+    animation:modalOpen .3s ease;
+}
+
+.close-modal{
+
+    float:right;
+
+    font-size:2rem;
+
+    cursor:pointer;
+}
+
+#modalBody{
+    margin-top:1rem;
+    line-height:1.8;
+}
+.clickable-card{
+    cursor:pointer;
+    transition:.3s;
+}
+
+.clickable-card:hover{
+    transform:translateY(-8px);
+}
+
+.cost-table tbody tr{
+    cursor:pointer;
+}
+
+@keyframes modalOpen{
+
+    from{
+        transform:translateY(-30px);
+        opacity:0;
+    }
+
+    to{
+        transform:translateY(0);
+        opacity:1;
+    }
+}
+/* =====================================================
+   ADDITIONS - paste at the very END of style.css
+   (later rules override the earlier ones)
+===================================================== */
+
+/* Anchor links shouldn't hide under the sticky header */
+html{
+    scroll-padding-top:80px;
+}
+
+/* ==========================
+   ACCESSIBLE CONTRAST
+   Darker blue so white text and blue-on-white text meet 4.5:1
+========================== */
+
+.hero{
+    background:linear-gradient(
+        rgba(3,105,161,.95),
+        rgba(15,118,110,.95)
+    );
+}
+
+.nav-links a:hover,
+.stat-card h2,
+.info-card h3,
+.comparison-card h3{
+    color:#0369a1;
+}
+
+.decision-buttons button,
+.cost-table th,
+.faq-question,
+.feedback-section button{
+    background:#0369a1;
+}
+
+.decision-buttons button:hover,
+.faq-question:hover,
+.feedback-section button:hover{
+    background:#075985;
+}
+
+.timeline-item{
+    border-left-color:#0369a1;
+}
+
+/* ==========================
+   KEYBOARD FOCUS
+========================== */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+.clickable-card:focus-visible,
+.close-modal:focus-visible{
+    outline:3px solid #f59e0b;
+    outline-offset:3px;
+}
+
+/* ==========================
+   FAQ
+========================== */
+
+.faq-question{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:1rem;
+    font-size:1rem;
+    font-family:inherit;
+}
+
+.faq-question::after{
+    content:"+";
+    font-size:1.4rem;
+    line-height:1;
+}
+
+.faq-item.open .faq-question::after{
+    content:"\2212";
+}
+
+.faq-item.open .faq-question{
+    border-radius:10px 10px 0 0;
+}
+
+/* ==========================
+   CARDS AND LAYOUT
+========================== */
+
+.card-grid{
+    grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));
+}
+
+.comparison-container{
+    grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));
+}
+
+/* Stat cards overlap the hero, so they should never be hidden by the reveal */
+.stats-section{
+    position:relative;
+}
+
+.cost-table{
+    border-radius:0;
+}
+
+.cost-table tbody tr:hover{
+    background:#eef7fb;
+}
+
+/* The close button needs to look and act like a button */
+.close-modal{
+    line-height:1;
+    padding:0 .4rem;
+    border-radius:6px;
+}
+
+.modal{
+    overflow-y:auto;
+}
+
+body.modal-open{
+    overflow:hidden;
+}
+
+.modal-note{
+    margin-top:1.5rem;
+    padding-top:1rem;
+    border-top:1px solid #e5e7eb;
+    font-size:.9rem;
+    color:#475569;
+}
+
+.glossary-empty,
+.form-status{
+    margin-top:1rem;
+    font-weight:600;
+    color:#0f766e;
+}
+
+.glossary-empty{
+    text-align:center;
+    color:#475569;
+}
+
+/* ==========================
+   MOBILE MENU (open state)
+========================== */
+
+@media(max-width:900px){
+
+    .nav-links.open{
+        display:flex;
+        flex-direction:column;
+        gap:1rem;
+
+        position:absolute;
+        top:100%;
+        left:0;
+        right:0;
+
+        padding:1.5rem 2rem;
+        background:white;
+        box-shadow:0 10px 15px rgba(0,0,0,.08);
+    }
+
+    .stat-card h2{
+        font-size:1.6rem;
+    }
+}
+
+/* ==========================
+   REDUCED MOTION
+========================== */
+
+@media(prefers-reduced-motion:reduce){
+
+    html{
+        scroll-behavior:auto;
+    }
+
+    *,
+    *::before,
+    *::after{
+        animation:none !important;
+        transition:none !important;
+    }
+
+    .hidden{
+        opacity:1;
+        transform:none;
+    }
+}
+
+/* ==========================
+   CONTACT DIRECTORY
+========================== */
+
+.directory-search{
+    display:block;
+    max-width:700px;
+    width:100%;
+    margin:0 auto 2rem;
+    padding:1rem;
+    border-radius:10px;
+    border:2px solid #cbd5e1;
+}
+
+.directory-wrap{
+    max-width:1300px;
+    margin:auto;
+    overflow-x:auto;
+}
+
+.directory-table{
+    min-width:900px;
+    font-size:.95rem;
+}
+
+.directory-table td,
+.directory-table th{
+    text-align:left;
+    vertical-align:top;
+}
+
+.directory-table td:first-child{
+    font-weight:600;
+}
+
+.directory-table a{
+    color:#0369a1;
+    overflow-wrap:anywhere;
+}
+
+.directory-empty{
+    text-align:center;
+    margin-top:1rem;
+    color:#475569;
+    font-weight:600;
+}
+
+/* =====================================================
+   ADDITIONS - paste at the very END of style.css
+   (later rules override the earlier ones)
+===================================================== */
+
+/* Anchor links shouldn't hide under the sticky header */
+html{
+    scroll-padding-top:80px;
+}
+
+/* ==========================
+   ACCESSIBLE CONTRAST
+   Darker blue so white text and blue-on-white text meet 4.5:1
+========================== */
+
+.hero{
+    background:linear-gradient(
+        rgba(3,105,161,.95),
+        rgba(15,118,110,.95)
+    );
+}
+
+.nav-links a:hover,
+.stat-card h2,
+.info-card h3,
+.comparison-card h3{
+    color:#0369a1;
+}
+
+.decision-buttons button,
+.cost-table th,
+.faq-question,
+.feedback-section button{
+    background:#0369a1;
+}
+
+.decision-buttons button:hover,
+.faq-question:hover,
+.feedback-section button:hover{
+    background:#075985;
+}
+
+.timeline-item{
+    border-left-color:#0369a1;
+}
+
+/* ==========================
+   KEYBOARD FOCUS
+========================== */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+.clickable-card:focus-visible,
+.close-modal:focus-visible{
+    outline:3px solid #f59e0b;
+    outline-offset:3px;
+}
+
+/* ==========================
+   FAQ
+========================== */
+
+.faq-question{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:1rem;
+    font-size:1rem;
+    font-family:inherit;
+}
+
+.faq-question::after{
+    content:"+";
+    font-size:1.4rem;
+    line-height:1;
+}
+
+.faq-item.open .faq-question::after{
+    content:"\2212";
+}
+
+.faq-item.open .faq-question{
+    border-radius:10px 10px 0 0;
+}
+
+/* ==========================
+   CARDS AND LAYOUT
+========================== */
+
+.card-grid{
+    grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));
+}
+
+.comparison-container{
+    grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));
+}
+
+/* Stat cards overlap the hero, so they should never be hidden by the reveal */
+.stats-section{
+    position:relative;
+}
+
+.cost-table{
+    border-radius:0;
+}
+
+.cost-table tbody tr:hover{
+    background:#eef7fb;
+}
+
+/* The close button needs to look and act like a button */
+.close-modal{
+    line-height:1;
+    padding:0 .4rem;
+    border-radius:6px;
+}
+
+.modal{
+    overflow-y:auto;
+}
+
+body.modal-open{
+    overflow:hidden;
+}
+
+.modal-note{
+    margin-top:1.5rem;
+    padding-top:1rem;
+    border-top:1px solid #e5e7eb;
+    font-size:.9rem;
+    color:#475569;
+}
+
+.glossary-empty,
+.form-status{
+    margin-top:1rem;
+    font-weight:600;
+    color:#0f766e;
+}
+
+.glossary-empty{
+    text-align:center;
+    color:#475569;
+}
+
+/* ==========================
+   MOBILE MENU (open state)
+========================== */
+
+@media(max-width:900px){
+
+    .nav-links.open{
+        display:flex;
+        flex-direction:column;
+        gap:1rem;
+
+        position:absolute;
+        top:100%;
+        left:0;
+        right:0;
+
+        padding:1.5rem 2rem;
+        background:white;
+        box-shadow:0 10px 15px rgba(0,0,0,.08);
+    }
+
+    .stat-card h2{
+        font-size:1.6rem;
+    }
+}
+
+/* ==========================
+   REDUCED MOTION
+========================== */
+
+@media(prefers-reduced-motion:reduce){
+
+    html{
+        scroll-behavior:auto;
+    }
+
+    *,
+    *::before,
+    *::after{
+        animation:none !important;
+        transition:none !important;
+    }
+
+    .hidden{
+        opacity:1;
+        transform:none;
+    }
+}
+
+/* ==========================
+   CONTACT DIRECTORY
+========================== */
+
+.directory-search{
+    display:block;
+    max-width:700px;
+    width:100%;
+    margin:0 auto 2rem;
+    padding:1rem;
+    border-radius:10px;
+    border:2px solid #cbd5e1;
+}
+
+.directory-wrap{
+    max-width:1300px;
+    margin:auto;
+    overflow-x:auto;
+}
+
+.directory-table{
+    min-width:900px;
+    font-size:.95rem;
+}
+
+.directory-table td,
+.directory-table th{
+    text-align:left;
+    vertical-align:top;
+}
+
+.directory-table td:first-child{
+    font-weight:600;
+}
+
+.directory-table a{
+    color:#0369a1;
+    overflow-wrap:anywhere;
+}
+
+.directory-empty{
+    text-align:center;
+    margin-top:1rem;
+    color:#475569;
+    font-weight:600;
+}
+
+/* ==========================
+   MULTI-PAGE NAVIGATION
+========================== */
+
+.page-hidden{
+    display:none !important;
+}
+
+.nav-links a[aria-current]{
+    color:#0369a1;
+    border-bottom:3px solid #0369a1;
+    padding-bottom:2px;
+}
+
+.nav-links{
+    gap:1.4rem;
+    flex-wrap:wrap;
+}
+
+.page-bar{
+    display:none;
+    align-items:center;
+    gap:1.5rem;
+    max-width:1300px;
+    margin:0 auto;
+    padding:1rem 2rem 0;
+}
+
+.page-bar a{
+    color:#0369a1;
+    font-weight:600;
+    text-decoration:none;
+}
+
+.page-bar a:hover{
+    text-decoration:underline;
+}
+
+.page-bar strong{
+    color:#475569;
+}
+
+.home-grid{
+    max-width:1300px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));
+    gap:1.5rem;
+}
+
+.home-card{
+    display:block;
+    background:white;
+    padding:2rem;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    text-decoration:none;
+    color:#1f2937;
+    border-top:6px solid #0369a1;
+    transition:.2s;
+}
+
+.home-card:hover{
+    transform:translateY(-6px);
+}
+
+.home-card h3{
+    color:#0369a1;
+    margin-bottom:.5rem;
+}
+
+@media(max-width:900px){
+    .nav-links.open{
+        max-height:80vh;
+        overflow-y:auto;
+    }
+}
